@@ -4,7 +4,7 @@ Sphere - is a php framework, which operates virtual entities - "spheres".
 The gist of the Sphere is to organize code into "spheres". It is done by adding the "o" constant to your php class, making it a sphere element.
 
     class something_useful{
-        const o='app::object::something.useful';// it is element index
+        const o='app::object::something.useful';// element index
     }
 
 app::object::something.useful - is called "index" ("sphere"::"element"::"subelement")
