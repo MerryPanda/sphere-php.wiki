@@ -7,13 +7,10 @@ The gist of the Sphere is to organize code into "spheres". It is done by adding 
         const o='app::object::something.useful';// element index
     }
 
-app::object::something.useful - is called "index" ("sphere"::"element"::"subelement")
-
-app - is a sphere title
-
-object - role or element
-
-something.useful - subelement title
+here is the index structure ("sphere"::"element"::"subelement"):
+* app - sphere title
+* object - element (defines an element role)
+* something.useful - subelement title
 
 The process of creating spheres is named "alloy". So at the end, you will get an alloy of your files. New classes can replace the older ones in alloy thus dynamically changing spheres.
 
