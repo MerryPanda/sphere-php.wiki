@@ -12,6 +12,6 @@ here is the index structure ("sphere"::"element"::"subelement"):
 * object - element (defines an element role)
 * something.useful - subelement title
 
-The process of creating spheres is named "alloy". So at the end, you will get an alloy of your files. New classes can replace the older ones in alloy thus dynamically changing spheres.
+The process of creating spheres is named "alloy". So at the end, you will get an alloy of your files. New classes can replace the older ones in alloy, thus dynamically changing spheres.
 
 
